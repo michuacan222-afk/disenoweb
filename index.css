@@ -1,0 +1,1723 @@
+.pagina-container1 {
+  width: 100%;
+  display: flex;
+  overflow: auto;
+  min-height: 100vh;
+  align-items: center;
+  flex-direction: column;
+}
+ 
+.pagina-thq-pagina-elm {
+  width: 100%;
+  height: 1024px;
+  display: flex;
+  overflow: hidden;
+  position: relative;
+  align-items: flex-start;
+  flex-shrink: 0;
+  background-color: rgba(255, 255, 255, 1);
+}
+ 
+.pagina-thq-frame16-elm {
+  top: 169px;
+  left: -8px;
+  width: 1455px;
+  height: 2687px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.pagina-thq-footer-elm {
+  top: 2144px;
+  left: 0px;
+  width: 1406px;
+  height: 543px;
+  display: flex;
+  padding: 26px 0;
+  position: absolute;
+  align-items: center;
+  flex-shrink: 0;
+  border-color: rgba(229, 231, 235, 1);
+  border-style: solid;
+  border-width: 1px 0 0;
+  flex-direction: column;
+  background-color: rgba(255, 255, 255, 1);
+}
+ 
+.pagina-thq-container-elm10 {
+  width: 1360px;
+  height: 425px;
+  display: flex;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.pagina-thq-container-elm11 {
+  gap: 16px;
+  display: flex;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.pagina-thq-heading4-elm1 {
+  width: 316px;
+  height: 24px;
+  display: flex;
+  position: relative;
+  align-self: stretch;
+  align-items: flex-start;
+}
+ 
+.pagina-thq-text-elm10 {
+  color: rgba(26, 26, 26, 1);
+  height: auto;
+  position: absolute;
+  text-align: left;
+  line-height: 24px;
+}
+ 
+.pagina-thq-container-elm12 {
+  gap: 10px;
+  height: 167px;
+  display: flex;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+ 
+.pagina-thq-text-elm11 {
+  color: rgba(102, 102, 102, 1);
+  height: auto;
+  text-align: left;
+  line-height: normal;
+}
+ 
+.pagina-thq-text-elm12 {
+  color: rgba(102, 102, 102, 1);
+  height: auto;
+  text-align: left;
+  line-height: normal;
+}
+ 
+.pagina-thq-text-elm13 {
+  color: rgba(102, 102, 102, 1);
+  height: auto;
+  text-align: left;
+  line-height: normal;
+}
+ 
+.pagina-thq-text-elm14 {
+  color: rgba(102, 102, 102, 1);
+  height: auto;
+  text-align: left;
+  line-height: normal;
+}
+ 
+.pagina-thq-text-elm15 {
+  color: rgba(102, 102, 102, 1);
+  height: auto;
+  text-align: left;
+  line-height: normal;
+}
+ 
+.pagina-thq-text-elm16 {
+  color: rgba(102, 102, 102, 1);
+  height: auto;
+  text-align: left;
+  line-height: normal;
+}
+ 
+.pagina-thq-container-elm13 {
+  gap: 16px;
+  display: flex;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.pagina-thq-heading4-elm2 {
+  width: 316px;
+  height: 24px;
+  display: flex;
+  position: relative;
+  align-self: stretch;
+  align-items: flex-start;
+}
+ 
+.pagina-thq-text-elm17 {
+  color: rgba(26, 26, 26, 1);
+  height: auto;
+  position: absolute;
+  text-align: left;
+  line-height: 24px;
+}
+ 
+.pagina-thq-link-elm10 {
+  width: 234.5px;
+  height: 19.5px;
+  display: flex;
+  position: relative;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.pagina-thq-text-elm18 {
+  color: rgba(102, 102, 102, 1);
+  height: auto;
+  position: absolute;
+  text-align: left;
+  line-height: normal;
+}
+ 
+.pagina-thq-link-elm11 {
+  width: 234.5px;
+  height: 19.5px;
+  display: flex;
+  position: relative;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.pagina-thq-text-elm19 {
+  top: 1px;
+  color: rgba(102, 102, 102, 1);
+  height: auto;
+  position: absolute;
+  text-align: left;
+  line-height: normal;
+}
+ 
+.pagina-thq-link-elm12 {
+  width: 234.5px;
+  height: 19.5px;
+  display: flex;
+  position: relative;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.pagina-thq-text-elm20 {
+  top: 1px;
+  color: rgba(102, 102, 102, 1);
+  height: auto;
+  position: absolute;
+  text-align: left;
+  line-height: normal;
+}
+ 
+.pagina-thq-link-elm13 {
+  width: 234.5px;
+  height: 19.5px;
+  display: flex;
+  position: relative;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.pagina-thq-text-elm21 {
+  top: 1px;
+  color: rgba(102, 102, 102, 1);
+  height: auto;
+  position: absolute;
+  text-align: left;
+  line-height: normal;
+}
+ 
+.pagina-thq-link-elm14 {
+  width: 234.5px;
+  height: 19.5px;
+  display: flex;
+  position: relative;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.pagina-thq-text-elm22 {
+  top: 1px;
+  color: rgba(102, 102, 102, 1);
+  height: auto;
+  position: absolute;
+  text-align: left;
+  line-height: normal;
+}
+ 
+.pagina-thq-text-elm23 {
+  color: rgba(102, 102, 102, 1);
+  height: auto;
+  text-align: left;
+  line-height: normal;
+}
+ 
+.pagina-thq-link-elm15 {
+  width: 234.5px;
+  height: 170.5px;
+  display: flex;
+  position: relative;
+  flex-grow: 1;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.pagina-thq-text-elm24 {
+  top: 1px;
+  color: rgba(102, 102, 102, 1);
+  height: auto;
+  position: absolute;
+  text-align: left;
+  line-height: normal;
+}
+ 
+.pagina-thq-container-elm14 {
+  gap: 16px;
+  display: flex;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.pagina-thq-heading4-elm3 {
+  width: 316px;
+  height: 24px;
+  display: flex;
+  position: relative;
+  align-self: stretch;
+  align-items: flex-start;
+}
+ 
+.pagina-thq-text-elm25 {
+  color: rgba(26, 26, 26, 1);
+  height: auto;
+  position: absolute;
+  text-align: left;
+  line-height: 24px;
+}
+ 
+.pagina-thq-paragraph-elm1 {
+  width: 316px;
+  height: 20.796875px;
+  display: flex;
+  position: relative;
+  align-self: stretch;
+  align-items: flex-start;
+}
+ 
+.pagina-thq-text-elm26 {
+  top: 0.5px;
+  color: rgba(102, 102, 102, 1);
+  height: auto;
+  position: absolute;
+  text-align: left;
+  line-height: normal;
+}
+ 
+.pagina-thq-container-elm15 {
+  gap: 12px;
+  display: flex;
+  align-self: stretch;
+  align-items: center;
+  flex-shrink: 0;
+}
+ 
+.pagina-thq-link-elm16 {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  border-radius: 16777200px;
+  justify-content: center;
+  background-color: rgba(240, 240, 240, 1);
+}
+ 
+.pagina-thq-text-elm27 {
+  color: rgba(85, 85, 85, 1);
+  height: auto;
+  font-size: 10px;
+  font-style: Bold;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 700;
+  line-height: 15px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.pagina-thq-link-elm17 {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  border-radius: 16777200px;
+  justify-content: center;
+  background-color: rgba(240, 240, 240, 1);
+}
+ 
+.pagina-thq-text-elm28 {
+  color: rgba(85, 85, 85, 1);
+  height: auto;
+  font-size: 10px;
+  font-style: Bold;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 700;
+  line-height: 15px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.pagina-thq-link-elm18 {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  border-radius: 16777200px;
+  justify-content: center;
+  background-color: rgba(240, 240, 240, 1);
+}
+ 
+.pagina-thq-text-elm29 {
+  color: rgba(85, 85, 85, 1);
+  height: auto;
+  font-size: 10px;
+  font-style: Bold;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 700;
+  line-height: 15px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.pagina-thq-container-elm16 {
+  width: 316px;
+  height: 425px;
+  display: flex;
+  position: relative;
+  flex-grow: 1;
+  align-self: stretch;
+  align-items: flex-start;
+}
+ 
+.pagina-thq-heading4-elm4 {
+  top: 0px;
+  left: 0px;
+  width: 235px;
+  height: 24px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.pagina-thq-text-elm30 {
+  color: rgba(26, 26, 26, 1);
+  height: auto;
+  position: absolute;
+  text-align: left;
+  line-height: 24px;
+}
+ 
+.pagina-thq-paragraph-elm2 {
+  top: 40px;
+  left: 0px;
+  width: 235px;
+  height: 62.390625px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.pagina-thq-text-elm31 {
+  top: 0.5px;
+  color: rgba(102, 102, 102, 1);
+  width: 191px;
+  height: auto;
+  position: absolute;
+  text-align: left;
+  line-height: normal;
+}
+ 
+.pagina-thq-email-input-elm {
+  top: 138px;
+  left: 0px;
+  color: rgba(10, 10, 10, 0.5);
+  width: 235px;
+  height: 41.5px;
+  display: flex;
+  padding: 10px 12px;
+  overflow: hidden;
+  position: absolute;
+  font-size: 13px;
+  text-align: left;
+  align-items: center;
+  flex-shrink: 0;
+  font-family: Inter;
+  font-weight: 400;
+  border-color: rgba(209, 213, 220, 1);
+  border-style: solid;
+  border-width: 1px;
+  border-radius: 4px;
+}
+ 
+.pagina-thq-button-elm {
+  top: 191.5px;
+  left: 0px;
+  width: 142px;
+  height: 36.5px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 0;
+  border-radius: 4px;
+  background-color: rgba(212, 101, 42, 1);
+}
+ 
+.pagina-thq-text-elm32 {
+  top: 10.5px;
+  left: 25px;
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  position: absolute;
+  font-size: 11px;
+  font-style: Bold;
+  text-align: center;
+  font-family: Inter;
+  font-weight: 700;
+  line-height: 16.5px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.pagina-thq-container-elm17 {
+  height: 81px;
+  display: flex;
+  padding: 21px 40px 0;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-shrink: 0;
+  border-color: rgba(243, 244, 246, 1);
+  border-style: solid;
+  border-width: 1px 0 0;
+  flex-direction: column;
+}
+ 
+.pagina-thq-container-elm18 {
+  gap: 670.7421875px;
+  display: flex;
+  align-self: stretch;
+  align-items: center;
+  flex-shrink: 0;
+  justify-content: space-between;
+}
+ 
+.pagina-thq-chonke-logo-elm {
+  width: 100px;
+  height: 59px;
+  display: flex;
+  overflow: hidden;
+  position: relative;
+  align-items: flex-start;
+  flex-shrink: 0;
+  background-size: cover;
+  background-image: url("public/tq_jsbp2jp6te-jlk9-200h.png");
+}
+ 
+.pagina-thq-paragraph-elm3 {
+  width: 263.2578125px;
+  height: 16.5px;
+  display: flex;
+  position: relative;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.pagina-thq-text-elm33 {
+  top: 0.5px;
+  color: rgba(153, 153, 153, 1);
+  height: auto;
+  position: absolute;
+  font-size: 11px;
+  font-style: Regular;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 400;
+  line-height: 16.5px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.pagina-thq-slider-elm {
+  top: 1505px;
+  left: 634px;
+  width: 138px;
+  height: 15px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.pagina-thq-ellipse2-elm {
+  top: 0px;
+  left: 0px;
+  width: 16px;
+  height: 16px;
+  position: absolute;
+}
+ 
+.pagina-thq-ellipse3-elm {
+  top: 0px;
+  left: 31px;
+  width: 16px;
+  height: 16px;
+  position: absolute;
+}
+ 
+.pagina-thq-ellipse6-elm {
+  top: 0px;
+  left: 125px;
+  width: 16px;
+  height: 16px;
+  position: absolute;
+}
+ 
+.pagina-thq-ellipse4-elm {
+  top: 0px;
+  left: 62px;
+  width: 17px;
+  height: 16px;
+  position: absolute;
+}
+ 
+.pagina-thq-ellipse5-elm {
+  top: 0px;
+  left: 94px;
+  width: 16px;
+  height: 16px;
+  position: absolute;
+}
+ 
+.pagina-thq-frame9-elm {
+  top: 610px;
+  left: 0px;
+  width: 1406px;
+  height: 832px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.pagina-thq-rectangle2-elm1 {
+  top: 0px;
+  left: 0px;
+  width: 722px;
+  height: 856px;
+  position: absolute;
+}
+ 
+.pagina-thq-rectangle2-elm2 {
+  top: 0px;
+  left: 722px;
+  width: 723px;
+  height: 856px;
+  position: absolute;
+}
+ 
+.pagina-thq-imagen1-elm {
+  top: 0px;
+  left: 7px;
+  width: 1440px;
+  height: 610px;
+  position: absolute;
+}
+ 
+.pagina-thq-rectangle1-elm {
+  top: 0px;
+  left: 0px;
+  width: 1440px;
+  height: 609px;
+  opacity: 0.30;
+  position: absolute;
+}
+ 
+.pagina-thq-text-elm34 {
+  top: 284px;
+  left: 78px;
+  color: rgba(255, 255, 255, 1);
+  width: 579px;
+  height: auto;
+  position: absolute;
+  font-size: 40px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Futura;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.pagina-thq-text-elm35 {
+  top: 98px;
+  left: 78px;
+  color: rgba(255, 255, 255, 1);
+  width: 579px;
+  height: auto;
+  position: absolute;
+  font-size: 60px;
+  font-style: Bold;
+  text-align: left;
+  font-family: Futura;
+  font-weight: 700;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.pagina-thq-botton-elm {
+  gap: 10px;
+  top: 392px;
+  left: 78px;
+  width: 400px;
+  display: flex;
+  padding: 15px 20px;
+  overflow: hidden;
+  position: absolute;
+  background: linear-gradient(180deg, rgba(74, 48, 109, 1) 0%, rgba(106, 57, 172, 1) 100%);
+  box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25) ;
+  align-items: flex-start;
+  flex-shrink: 0;
+  border-radius: 18px;
+  justify-content: center;
+}
+ 
+.pagina-thq-text-elm36 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  flex-grow: 1;
+  text-align: center;
+  line-height: normal;
+}
+ 
+.pagina-thq-container-elm19 {
+  gap: 32px;
+  top: 1583px;
+  left: 200px;
+  width: 1006px;
+  height: 439px;
+  display: flex;
+  position: absolute;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+ 
+.pagina-thq-text-elm37 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  align-self: stretch;
+  text-align: center;
+  line-height: normal;
+}
+ 
+.pagina-thq-container-elm20 {
+  display: flex;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.pagina-thq-link-elm19 {
+  width: 236.5px;
+  height: 386.6640625px;
+  display: flex;
+  position: relative;
+  flex-grow: 1;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.pagina-thq-product-page-elm10 {
+  top: 0px;
+  left: 0px;
+  width: 244px;
+  height: 324.6640625px;
+  display: flex;
+  overflow: hidden;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 0;
+  border-radius: 4px;
+  flex-direction: column;
+  background-color: rgba(245, 245, 245, 1);
+}
+ 
+.pagina-thq-image-chonke-oversize-hoodie-elm {
+  width: 243.5px;
+  height: 324.6640625px;
+  display: flex;
+  overflow: hidden;
+  position: relative;
+  align-self: stretch;
+  align-items: flex-start;
+  background-size: cover;
+  background-image: url("public/tq_fg9m5d_0hw-nx2d-1500w.png");
+}
+ 
+.pagina-thq-product-page-elm11 {
+  top: 332.6640625px;
+  left: 0px;
+  width: 244px;
+  height: 18px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.pagina-thq-text-elm38 {
+  top: 0.5px;
+  color: rgba(26, 26, 26, 1);
+  height: auto;
+  position: absolute;
+  font-size: 12px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: 18px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.pagina-thq-product-page-elm12 {
+  top: 352.6640625px;
+  left: 0px;
+  width: 244px;
+  height: 18px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.pagina-thq-text-elm39 {
+  top: 0.5px;
+  color: rgba(85, 85, 85, 1);
+  height: auto;
+  position: absolute;
+  font-size: 12px;
+  font-style: Regular;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 400;
+  line-height: 18px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.pagina-thq-product-page-elm13 {
+  gap: 4px;
+  top: 376.6640625px;
+  left: 0px;
+  width: 244px;
+  height: 10px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.pagina-thq-text-elm40 {
+  width: 10px;
+  height: 10px;
+  display: flex;
+  padding: 1px;
+  position: relative;
+  align-items: flex-start;
+  flex-shrink: 0;
+  border-color: rgba(0, 0, 0, 0);
+  border-style: solid;
+  border-width: 1px;
+  border-radius: 16777200px;
+  background-color: rgba(26, 26, 26, 1);
+}
+ 
+.pagina-thq-text-elm41 {
+  width: 10px;
+  height: 10px;
+  display: flex;
+  padding: 1px;
+  position: relative;
+  align-items: flex-start;
+  flex-shrink: 0;
+  border-color: rgba(0, 0, 0, 0);
+  border-style: solid;
+  border-width: 1px;
+  border-radius: 16777200px;
+  background-color: rgba(61, 61, 61, 1);
+}
+ 
+.pagina-thq-text-elm42 {
+  width: 10px;
+  height: 10px;
+  display: flex;
+  padding: 1px;
+  position: relative;
+  align-items: flex-start;
+  flex-shrink: 0;
+  border-color: rgba(0, 0, 0, 0);
+  border-style: solid;
+  border-width: 1px;
+  border-radius: 16777200px;
+  background-color: rgba(28, 37, 65, 1);
+}
+ 
+.pagina-thq-text-elm43 {
+  width: 10px;
+  height: 10px;
+  display: flex;
+  padding: 1px;
+  position: relative;
+  align-items: flex-start;
+  flex-shrink: 0;
+  border-color: rgba(0, 0, 0, 0);
+  border-style: solid;
+  border-width: 1px;
+  border-radius: 16777200px;
+  background-color: rgba(74, 90, 58, 1);
+}
+ 
+.pagina-thq-text-elm44 {
+  width: 10px;
+  height: 10px;
+  display: flex;
+  padding: 1px;
+  position: relative;
+  align-items: flex-start;
+  flex-shrink: 0;
+  border-color: rgba(0, 0, 0, 0);
+  border-style: solid;
+  border-width: 1px;
+  border-radius: 16777200px;
+  background-color: rgba(201, 185, 154, 1);
+}
+ 
+.pagina-thq-link-elm20 {
+  width: 236.5px;
+  height: 386.6640625px;
+  display: flex;
+  position: relative;
+  flex-grow: 1;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.pagina-thq-product-page-elm14 {
+  top: 0px;
+  left: 0px;
+  width: 244px;
+  height: 324.6640625px;
+  display: flex;
+  overflow: hidden;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 0;
+  border-radius: 4px;
+  flex-direction: column;
+  background-color: rgba(245, 245, 245, 1);
+}
+ 
+.pagina-thq-image-chonke-utility-cargo-pant-elm {
+  width: 243.5px;
+  height: 324.6640625px;
+  display: flex;
+  overflow: hidden;
+  position: relative;
+  align-self: stretch;
+  align-items: flex-start;
+  background-size: cover;
+  background-image: url("public/tq_gx4rlej84t-txv3-1500w.png");
+}
+ 
+.pagina-thq-product-page-elm15 {
+  top: 332.6640625px;
+  left: 0px;
+  width: 244px;
+  height: 18px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.pagina-thq-text-elm45 {
+  top: 0.5px;
+  color: rgba(26, 26, 26, 1);
+  height: auto;
+  position: absolute;
+  font-size: 12px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: 18px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.pagina-thq-product-page-elm16 {
+  top: 352.6640625px;
+  left: 0px;
+  width: 244px;
+  height: 18px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.pagina-thq-text-elm46 {
+  top: 0.5px;
+  color: rgba(85, 85, 85, 1);
+  height: auto;
+  position: absolute;
+  font-size: 12px;
+  font-style: Regular;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 400;
+  line-height: 18px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.pagina-thq-product-page-elm17 {
+  gap: 4px;
+  top: 376.6640625px;
+  left: 0px;
+  width: 244px;
+  height: 10px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.pagina-thq-text-elm47 {
+  width: 10px;
+  height: 10px;
+  display: flex;
+  padding: 1px;
+  position: relative;
+  align-items: flex-start;
+  flex-shrink: 0;
+  border-color: rgba(0, 0, 0, 0);
+  border-style: solid;
+  border-width: 1px;
+  border-radius: 16777200px;
+  background-color: rgba(74, 90, 58, 1);
+}
+ 
+.pagina-thq-text-elm48 {
+  width: 10px;
+  height: 10px;
+  display: flex;
+  padding: 1px;
+  position: relative;
+  align-items: flex-start;
+  flex-shrink: 0;
+  border-color: rgba(0, 0, 0, 0);
+  border-style: solid;
+  border-width: 1px;
+  border-radius: 16777200px;
+  background-color: rgba(26, 26, 26, 1);
+}
+ 
+.pagina-thq-text-elm49 {
+  width: 10px;
+  height: 10px;
+  display: flex;
+  padding: 1px;
+  position: relative;
+  align-items: flex-start;
+  flex-shrink: 0;
+  border-color: rgba(0, 0, 0, 0);
+  border-style: solid;
+  border-width: 1px;
+  border-radius: 16777200px;
+  background-color: rgba(107, 76, 59, 1);
+}
+ 
+.pagina-thq-text-elm50 {
+  width: 10px;
+  height: 10px;
+  display: flex;
+  padding: 1px;
+  position: relative;
+  align-items: flex-start;
+  flex-shrink: 0;
+  border-color: rgba(0, 0, 0, 0);
+  border-style: solid;
+  border-width: 1px;
+  border-radius: 16777200px;
+  background-color: rgba(201, 185, 154, 1);
+}
+ 
+.pagina-thq-text-elm51 {
+  width: 10px;
+  height: 10px;
+  display: flex;
+  padding: 1px;
+  position: relative;
+  align-items: flex-start;
+  flex-shrink: 0;
+  border-color: rgba(0, 0, 0, 0);
+  border-style: solid;
+  border-width: 1px;
+  border-radius: 16777200px;
+  background-color: rgba(28, 37, 65, 1);
+}
+ 
+.pagina-thq-link-elm21 {
+  width: 236.5px;
+  height: 386.6640625px;
+  display: flex;
+  position: relative;
+  flex-grow: 1;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.pagina-thq-product-page-elm18 {
+  top: 0px;
+  left: 0px;
+  width: 244px;
+  height: 324.6640625px;
+  display: flex;
+  overflow: hidden;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 0;
+  border-radius: 4px;
+  flex-direction: column;
+  background-size: cover;
+  background-image: url("public/tq_myl_nnqw0f-naec-1500h.png");
+}
+ 
+.pagina-thq-image-chonke-classic-pant-elm {
+  width: 243.5px;
+  height: 324.6640625px;
+  display: flex;
+  overflow: hidden;
+  position: relative;
+  align-self: stretch;
+  align-items: flex-start;
+}
+ 
+.pagina-thq-product-page-elm19 {
+  top: 332.6640625px;
+  left: 0px;
+  width: 244px;
+  height: 18px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.pagina-thq-text-elm52 {
+  top: 0.5px;
+  color: rgba(26, 26, 26, 1);
+  height: auto;
+  position: absolute;
+  font-size: 12px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: 18px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.pagina-thq-product-page-elm20 {
+  top: 352.6640625px;
+  left: 0px;
+  width: 244px;
+  height: 18px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.pagina-thq-text-elm53 {
+  top: 0.5px;
+  color: rgba(85, 85, 85, 1);
+  height: auto;
+  position: absolute;
+  font-size: 12px;
+  font-style: Regular;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 400;
+  line-height: 18px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.pagina-thq-product-page-elm21 {
+  gap: 4px;
+  top: 376.6640625px;
+  left: 0px;
+  width: 244px;
+  height: 10px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.pagina-thq-text-elm54 {
+  width: 10px;
+  height: 10px;
+  display: flex;
+  padding: 1px;
+  position: relative;
+  align-items: flex-start;
+  flex-shrink: 0;
+  border-color: rgba(0, 0, 0, 0);
+  border-style: solid;
+  border-width: 1px;
+  border-radius: 16777200px;
+  background-color: rgba(107, 76, 59, 1);
+}
+ 
+.pagina-thq-text-elm55 {
+  width: 10px;
+  height: 10px;
+  display: flex;
+  padding: 1px;
+  position: relative;
+  align-items: flex-start;
+  flex-shrink: 0;
+  border-color: rgba(0, 0, 0, 0);
+  border-style: solid;
+  border-width: 1px;
+  border-radius: 16777200px;
+  background-color: rgba(26, 26, 26, 1);
+}
+ 
+.pagina-thq-text-elm56 {
+  width: 10px;
+  height: 10px;
+  display: flex;
+  padding: 1px;
+  position: relative;
+  align-items: flex-start;
+  flex-shrink: 0;
+  border-color: rgba(0, 0, 0, 0);
+  border-style: solid;
+  border-width: 1px;
+  border-radius: 16777200px;
+  background-color: rgba(74, 90, 58, 1);
+}
+ 
+.pagina-thq-text-elm57 {
+  width: 10px;
+  height: 10px;
+  display: flex;
+  padding: 1px;
+  position: relative;
+  align-items: flex-start;
+  flex-shrink: 0;
+  border-color: rgba(0, 0, 0, 0);
+  border-style: solid;
+  border-width: 1px;
+  border-radius: 16777200px;
+  background-color: rgba(212, 197, 169, 1);
+}
+ 
+.pagina-thq-text-elm58 {
+  width: 10px;
+  height: 10px;
+  display: flex;
+  padding: 1px;
+  position: relative;
+  align-items: flex-start;
+  flex-shrink: 0;
+  border-color: rgba(0, 0, 0, 0);
+  border-style: solid;
+  border-width: 1px;
+  border-radius: 16777200px;
+  background-color: rgba(138, 138, 138, 1);
+}
+ 
+.pagina-thq-link-elm22 {
+  width: 236.5px;
+  height: 386.6640625px;
+  display: flex;
+  position: relative;
+  flex-grow: 1;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.pagina-thq-product-page-elm22 {
+  top: 0px;
+  left: 0px;
+  width: 244px;
+  height: 324.6640625px;
+  display: flex;
+  overflow: hidden;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 0;
+  border-radius: 4px;
+  flex-direction: column;
+  background-color: rgba(245, 245, 245, 1);
+}
+ 
+.pagina-thq-image-chonke-gadget-pant-elm {
+  width: 243.5px;
+  height: 324.6640625px;
+  display: flex;
+  overflow: hidden;
+  position: relative;
+  align-self: stretch;
+  align-items: flex-start;
+  background-size: cover;
+  background-image: url("public/tq_yg6rsfaywh-ix7t-1500w.png");
+}
+ 
+.pagina-thq-product-page-elm23 {
+  top: 332.6640625px;
+  left: 0px;
+  width: 244px;
+  height: 18px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.pagina-thq-text-elm59 {
+  top: 0.5px;
+  color: rgba(26, 26, 26, 1);
+  height: auto;
+  position: absolute;
+  font-size: 12px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: 18px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.pagina-thq-product-page-elm24 {
+  top: 352.6640625px;
+  left: 0px;
+  width: 244px;
+  height: 18px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.pagina-thq-text-elm60 {
+  top: 0.5px;
+  color: rgba(85, 85, 85, 1);
+  height: auto;
+  position: absolute;
+  font-size: 12px;
+  font-style: Regular;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 400;
+  line-height: 18px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.pagina-thq-product-page-elm25 {
+  gap: 4px;
+  top: 376.6640625px;
+  left: 0px;
+  width: 244px;
+  height: 10px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.pagina-thq-text-elm61 {
+  width: 10px;
+  height: 10px;
+  display: flex;
+  padding: 1px;
+  position: relative;
+  align-items: flex-start;
+  flex-shrink: 0;
+  border-color: rgba(0, 0, 0, 0);
+  border-style: solid;
+  border-width: 1px;
+  border-radius: 16777200px;
+  background-color: rgba(74, 90, 58, 1);
+}
+ 
+.pagina-thq-text-elm62 {
+  width: 10px;
+  height: 10px;
+  display: flex;
+  padding: 1px;
+  position: relative;
+  align-items: flex-start;
+  flex-shrink: 0;
+  border-color: rgba(0, 0, 0, 0);
+  border-style: solid;
+  border-width: 1px;
+  border-radius: 16777200px;
+  background-color: rgba(26, 26, 26, 1);
+}
+ 
+.pagina-thq-text-elm63 {
+  width: 10px;
+  height: 10px;
+  display: flex;
+  padding: 1px;
+  position: relative;
+  align-items: flex-start;
+  flex-shrink: 0;
+  border-color: rgba(0, 0, 0, 0);
+  border-style: solid;
+  border-width: 1px;
+  border-radius: 16777200px;
+  background-color: rgba(61, 61, 61, 1);
+}
+ 
+.pagina-thq-text-elm64 {
+  width: 10px;
+  height: 10px;
+  display: flex;
+  padding: 1px;
+  position: relative;
+  align-items: flex-start;
+  flex-shrink: 0;
+  border-color: rgba(0, 0, 0, 0);
+  border-style: solid;
+  border-width: 1px;
+  border-radius: 16777200px;
+  background-color: rgba(28, 37, 65, 1);
+}
+ 
+.pagina-thq-text-elm65 {
+  width: 10px;
+  height: 10px;
+  display: flex;
+  padding: 1px;
+  position: relative;
+  align-items: flex-start;
+  flex-shrink: 0;
+  border-color: rgba(0, 0, 0, 0);
+  border-style: solid;
+  border-width: 1px;
+  border-radius: 16777200px;
+  background-color: rgba(123, 94, 167, 1);
+}
+ 
+.pagina-thq-nav-bar-elm {
+  top: 0px;
+  left: 0px;
+  width: 1440px;
+  height: 169px;
+  display: flex;
+  overflow: hidden;
+  position: absolute;
+  box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25) ;
+  align-items: flex-start;
+  flex-shrink: 0;
+  border-color: rgba(74, 48, 109, 1);
+  border-style: solid;
+  border-width: 3px;
+  background-color: rgba(255, 255, 255, 1);
+}
+ 
+.pagina-thq-recurso5xl2-elm {
+  top: 38px;
+  left: 121px;
+  width: 157px;
+  height: 93px;
+  position: absolute;
+}
+ 
+.pagina-thq-lupa-elm {
+  top: 70px;
+  left: 1150px;
+  width: 27.750259399414062px;
+  height: 27.750015258789062px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 1;
+}
+ 
+.pagina-thq-vector-elm1 {
+  top: 0px;
+  left: 0px;
+  width: 25px;
+  height: 25px;
+  position: absolute;
+}
+ 
+.pagina-thq-vector-elm2 {
+  top: 21.120834350585938px;
+  left: 21.120849609375px;
+  width: 7px;
+  height: 7px;
+  position: absolute;
+}
+ 
+.pagina-thq-perfil-elm {
+  top: 70px;
+  left: 1227.0833740234375px;
+  width: 21.583332061767578px;
+  height: 27.75px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 1;
+}
+ 
+.pagina-thq-vector-elm3 {
+  top: 18.5px;
+  left: 0px;
+  width: 22px;
+  height: 9px;
+  position: absolute;
+}
+ 
+.pagina-thq-vector-elm4 {
+  top: 0px;
+  left: 4.625px;
+  width: 12px;
+  height: 12px;
+  position: absolute;
+}
+ 
+.pagina-thq-carro-elm {
+  top: 69px;
+  left: 1296.535400390625px;
+  width: 30.895000457763672px;
+  height: 30.75624656677246px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 1;
+}
+ 
+.pagina-thq-vector-elm5 {
+  top: 27.67291259765625px;
+  left: 7.6312255859375px;
+  width: 3px;
+  height: 3px;
+  position: absolute;
+}
+ 
+.pagina-thq-vector-elm6 {
+  top: 27.67291259765625px;
+  left: 24.589599609375px;
+  width: 3px;
+  height: 3px;
+  position: absolute;
+}
+ 
+.pagina-thq-vector-elm7 {
+  top: 0px;
+  left: 0px;
+  width: 31px;
+  height: 22px;
+  position: absolute;
+}
+ 
+.pagina-thq-frame3-elm {
+  top: 76px;
+  left: 312px;
+  width: 143px;
+  height: 16px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.pagina-thq-text-elm66 {
+  color: rgba(74, 48, 109, 1);
+  width: 143px;
+  height: auto;
+  position: absolute;
+  font-size: 18px;
+  font-style: Medium;
+  text-align: center;
+  font-family: Futura;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.pagina-thq-frame4-elm {
+  top: 76px;
+  left: 475px;
+  width: 143px;
+  height: 16px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.pagina-thq-text-elm67 {
+  color: rgba(74, 48, 109, 1);
+  width: 143px;
+  height: auto;
+  position: absolute;
+  font-size: 18px;
+  font-style: Medium;
+  text-align: center;
+  font-family: Futura;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.pagina-thq-frame5-elm {
+  top: 76px;
+  left: 638px;
+  width: 143px;
+  height: 16px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.pagina-thq-text-elm68 {
+  color: rgba(74, 48, 109, 1);
+  width: 143px;
+  height: auto;
+  position: absolute;
+  font-size: 18px;
+  font-style: Medium;
+  text-align: center;
+  font-family: Futura;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.pagina-thq-frame6-elm {
+  top: 76px;
+  left: 801px;
+  width: 143px;
+  height: 16px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.pagina-thq-text-elm69 {
+  color: rgba(74, 48, 109, 1);
+  width: 143px;
+  height: auto;
+  position: absolute;
+  font-size: 18px;
+  font-style: Medium;
+  text-align: center;
+  font-family: Futura;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.pagina-thq-frame7-elm {
+  top: 76px;
+  left: 964px;
+  width: 143px;
+  height: 16px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.pagina-thq-text-elm70 {
+  color: rgba(74, 48, 109, 1);
+  width: 143px;
+  height: auto;
+  position: absolute;
+  font-size: 18px;
+  font-style: Medium;
+  text-align: center;
+  font-family: Futura;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.pagina-link {
+  display: contents;
+}
+ 
+.pagina-container2 {
+  right: 50px;
+  border: 1px solid #ffffff5c;
+  bottom: 30px;
+  display: flex;
+  z-index: 22;
+  position: fixed;
+  box-shadow: 5px 5px 10px 0px rgba(31, 31, 31, 0.4);
+  min-height: auto;
+  align-items: center;
+  padding-top: 8px;
+  padding-left: 12px;
+  border-radius: 8px;
+  padding-right: 12px;
+  padding-bottom: 8px;
+  backdrop-filter: blur(6px);
+  background-color: rgba(41, 41, 41, 0.41);
+}
+ 
+.pagina-icon1 {
+  width: 24px;
+  margin-right: 4px;
+}
+ 
+.pagina-text {
+  color: white;
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 24px;
+}
